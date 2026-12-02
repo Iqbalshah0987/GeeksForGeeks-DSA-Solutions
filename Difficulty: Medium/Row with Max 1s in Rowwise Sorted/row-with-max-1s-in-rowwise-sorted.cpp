@@ -4,17 +4,18 @@ class Solution {
         // code here
         
         int row=arr.size(), col=arr[0].size();
+        int i=0, j=col-1, ans=-1;
         
-        int r=0, c=col-1, index=-1;
-        while(r<row && c<col){
-            if(arr[r][c]==0){
-                r++;
+        while(i<row && j>=0){
+            
+            if(arr[i][j] == 1){
+                j--;
+                ans = i;
             }else{
-                c--;
-                index = r;
+                i++;
             }
         }
         
-        return index;
+        return ans;
     }
 };
