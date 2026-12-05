@@ -40,28 +40,34 @@ class Solution {
         
         return ans;
     }
+    
     int largestArea(vector<int> &heights){
-        int n = heights.size();
-        vector<int> next=nextSmaller(heights), prev=prevSmaller(heights);
-        int area = INT_MIN;
         
+        int n = heights.size();
+        vector<int> next=nextSmaller(heights);
+        vector<int> prev=prevSmaller(heights);
+        
+        int area = INT_MIN;
+
         for(int i=0; i<n; i++){
             int l = heights[i];
             int b = next[i] - prev[i] - 1;
-            
+
             area = max(area, l*b);
         }
-        
+
         return area;
     }
     int maxArea(vector<vector<int>> &mat) {
         // code here
+        
         int row=mat.size(), col=mat[0].size();
         vector<int> heights(col, 0);
-        int area = INT_MIN;
+        int area=0;
         
         for(int i=0; i<row; i++){
             for(int j=0; j<col; j++){
+                
                 if(mat[i][j] == 1){
                     heights[j] += 1;
                 }else{
