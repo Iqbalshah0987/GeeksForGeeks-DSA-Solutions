@@ -3,19 +3,22 @@ class Solution {
     void nextPermutation(vector<int>& arr) {
         // code here
         
-        // step 1: find a number from `right to left` which is smaller than the right value
-        int i=arr.size()-2;
-        while(i>=0 && arr[i]>=arr[i+1]) i--;
+        int n=arr.size();
         
-        // step 2: find a number from `right to left` which is greater than the ith value
+        // step 1: find first element which has next is greater element
+        int i=n-2;
+        while(i>=0 && arr[i] >= arr[i+1]) i--;
+        
+        // step 2:
         if(i>=0){
-            int j=arr.size()-1;
-            while(j>=i && arr[j] <= arr[i]) j--;
+            // find first greater element of i from right 
+            int j=n-1;
+            while(j>=i && arr[j]<=arr[i]) j--;
             
             swap(arr[i], arr[j]);
         }
         
-        // step 3: reverse from ith to end of the array
+        // step 3:
         reverse(arr.begin()+i+1, arr.end());
     }
 };
