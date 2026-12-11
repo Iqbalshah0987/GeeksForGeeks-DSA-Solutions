@@ -5,7 +5,7 @@ class Solution {
         
         string str="";
         for(char ch: s){
-            if(str.back()!=ch){
+            if(ch != str.back()){
                 str.push_back(ch);
             }
         }
