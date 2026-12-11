@@ -3,19 +3,19 @@ class Solution {
     int minimumNumberOfSwaps(string& s) {
         // code here
         
-        int open=0, close=0, unbalanced=0, swaps=0;
+        int open=0, close=0, balanced=0, swaps=0;
         for(char ch: s){
-            if(ch=='['){
+            if(ch == '['){
                 open++;
                 
-                if(unbalanced>0){
-                    swaps += unbalanced;
-                    unbalanced--;
+                if(balanced>0){
+                    swaps += balanced;
+                    balanced--;
                 }
             }else{
                 close++;
                 
-                unbalanced = close-open;
+                balanced = close-open;
             }
         }
         
