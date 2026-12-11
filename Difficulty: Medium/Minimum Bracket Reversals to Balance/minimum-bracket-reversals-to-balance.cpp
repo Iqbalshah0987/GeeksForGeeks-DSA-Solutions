@@ -2,18 +2,21 @@ class Solution {
   public:
     int countMinReversals(string s) {
         // code here
+        
         int n = s.size();
         
         if(n%2 == 1) return -1;
         
         stack<char> st;
         for(char ch: s){
+            
             if(st.empty() || ch=='{' || st.top()=='}'){
                 st.push(ch);
             }else{
                 st.pop();
             }
         }
+        
         
         int open=0, close=0;
         while(!st.empty()){
