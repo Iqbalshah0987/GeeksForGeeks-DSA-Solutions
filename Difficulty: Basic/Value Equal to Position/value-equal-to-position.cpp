@@ -2,11 +2,10 @@ class Solution {
   public:
     vector<int> valEqualToPos(vector<int>& arr) {
         // code here
-        int n = arr.size();
         vector<int> ans;
-        for(int i=0; i<n; i++){
-            if(arr[i] == i+1){
-                ans.push_back(arr[i]);
+        for(int i=0; i<arr.size(); i++){
+            if(i+1 == arr[i]){
+                ans.push_back(i+1);
             }
         }
         
