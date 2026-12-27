@@ -1,0 +1,6 @@
+<h2><a href="https://www.geeksforgeeks.org/problems/middle-of-three2926/1">Middle of Three</a></h2><h3>Difficulty Level : Difficulty: Basic</h3><hr><div class="problems_problem_content__Xm_eO" style="--text-color: var(--problem-text-color);"><p><span style="font-size: 14pt;">Given three distinct numbers <strong>a</strong>, <strong>b</strong> and <strong>c</strong>, find the middle value, i.e., the number that is neither the smallest nor the largest. Try to do it with minimum comparisons.</span></p><p><span style="font-size: 14pt;"><strong>Examples :</strong></span></p><pre><span style="font-size: 14pt;"><strong>Input: </strong>a = 978, b = 518, c = 300
+<strong>Output: </strong>518
+<strong>Explanation: </strong>Since 518 &gt; 300 and 518 &lt; 978. So 518 is the middle element.</span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>a = 162, b = 934, c = 200
+<strong>Output: </strong>200
+<strong style="font-size: 14pt;">Explanation</strong><strong>: </strong>Since 200 &gt; 162 and 200 &lt; 934. So 200 is the middle element.<br></span></pre><pre><span style="font-size: 14pt;"><strong>Input: </strong>a = 246, b = 214, c = 450
+<strong>Output: </strong>246</span></pre></div><br><p><span style=font-size:18px><strong>Topic Tags : </strong><br><code>Mathematics</code>&nbsp;<code>Numbers</code>&nbsp;
